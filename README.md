@@ -4,7 +4,7 @@ Modelo de landing page para pizzarias e rodízios. Os preços são fictícios e 
 
 ## Como adaptar
 - Troque os textos entre `[colchetes]` em `index.html`.
-- Troque as imagens em `img/` pelas fotos reais (mesmos nomes, ou atualize o `src`).
+- As fotos em `img/` são de exemplo, do Unsplash (licença livre). Troque pelas fotos reais da pizzaria (mesmos nomes, ou atualize o `src`).
 - Troque o número do WhatsApp em `https://wa.me/5500000000000`.
 
 Site estático, sem build. Pode ser hospedado direto no Cloudflare Pages.
