@@ -27,18 +27,36 @@ a{color:#F5ECE6}a:hover{color:#FF5A4E}a:focus-visible{outline:3px solid #FF5A4E;
 .sf-check{background-color:#F5ECE6;background-image:linear-gradient(90deg,rgba(200,48,43,.55) 50%,transparent 50%),linear-gradient(rgba(200,48,43,.55) 50%,transparent 50%);background-size:32px 32px}
 .sf-t{border-collapse:separate;border-spacing:0;overflow:clip}.sf-t td,.sf-t th{border-bottom:1px solid #DCCFC2}.sf-t tbody tr:last-child td,.sf-t tbody tr:last-child th{border-bottom:0}
 @media (max-width:700px){.sf-nl{display:none}}
+@media (max-width:700px){
+.m-hdr{flex-wrap:nowrap!important;padding:16px 20px!important}.m-hdr .sf-btn{padding:11px 14px!important;font-size:14px;white-space:nowrap}.m-hdr>a>span:first-child{font-size:21px!important;white-space:nowrap}.m-hdr>a>span+span{font-size:9px!important;letter-spacing:.24em!important}.m-vis img{object-position:50% 15%}.m-row>div>div>a{width:100%}
+.m-hero{padding:4px 20px 56px!important;gap:28px!important}.m-herotxt{align-items:center!important;text-align:center;gap:20px!important}
+.m-chips{justify-content:center!important;gap:8px 16px!important;font-size:13px!important}
+.m-prices{width:100%}.m-prices>div{padding:16px 6px!important;align-items:center;text-align:center}
+.m-ctas{width:100%;flex-direction:column}.m-ctas a{justify-content:center;box-sizing:border-box;width:100%}
+.m-lamps,.m-art .sf-reveal.d2{display:none!important}.m-art{padding-top:0!important;flex-basis:100%!important}.m-art .sf-reveal{width:100%!important;aspect-ratio:4/3!important}
+.sf-check{padding:16px!important}.sf-check>div{flex-direction:column;text-align:center;padding:28px 20px!important}.sf-check>div>div{align-items:center}.sf-check>div>div>span+span{font-size:26px!important}.sf-check a{width:100%;box-sizing:border-box;text-align:center}
+.m-sec{padding:64px 20px!important;gap:32px!important}section h2{text-align:center}.m-ctr{align-items:center;text-align:center}
+.m-tbl{min-width:0!important;font-size:15px!important}.m-tbl thead span+span{font-size:19px!important;white-space:nowrap}.m-tbl th,.m-tbl td{padding-left:4px!important;padding-right:4px!important}
+#buffet>div>div:first-child{justify-content:center;text-align:center}.m-gal{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}.m-gal figcaption{font-size:13px!important}
+.m-steps li{align-items:center;text-align:center;padding:24px 0!important}
+.m-rev span[aria-hidden]{display:none}.m-rev blockquote,.m-rev figure{text-align:center;align-items:center}.m-rev blockquote p{font-size:24px!important}
+.m-row>div{padding:44px 20px!important;justify-content:center!important;text-align:center}.m-row>div>div{align-items:center;margin:0 auto}.m-row a{align-self:stretch!important;text-align:center;box-sizing:border-box}.m-row>div>div:last-child{flex-direction:column;width:100%}
+.m-row h2{font-size:32px!important}
+.m-vis>div:last-child{align-items:center;text-align:center}.m-dl{grid-template-columns:1fr!important;width:100%;gap:14px!important}.m-vis>div:last-child>div{flex-direction:column;width:100%}.m-vis a.sf-btn{text-align:center;box-sizing:border-box}.m-vis>div:first-child{min-height:240px!important}
+.m-foot{flex-direction:column;align-items:center;text-align:center;padding:28px 20px 36px!important}
+}
 @media (prefers-reduced-motion:reduce){.sf-in,.sf-glow{animation:sfOn2 300ms ease forwards;transform:none}.sf-reveal{animation:none;clip-path:none}.sf-lamp{animation:none}}
 </style>
 </head>
 <body>
 <div style="font-family: 'Manrope', system-ui, sans-serif; color: #F5ECE6; background: radial-gradient(1100px 680px at 82% -8%, rgba(214,40,40,0.34), transparent 62%), radial-gradient(900px 600px at -10% 105%, rgba(120,14,20,0.35), transparent 60%), #120D0D; overflow: hidden">
 
-<header style="position: relative; z-index: 3; max-width: 1280px; margin: 0 auto; padding: 22px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px">
+<header class="m-hdr" style="position: relative; z-index: 3; max-width: 1280px; margin: 0 auto; padding: 22px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px">
 <a href="#topo" style="text-decoration: none; display: flex; flex-direction: column; line-height: 1">
 <span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 30px; letter-spacing: 0.04em">SUA PIZZARIA</span>
 <span style="font-size: 11px; letter-spacing: 0.32em; color: #B8A3A0; margin-top: 4px">PIZZARIA &amp; RODÍZIO</span>
 </a>
-<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 15px; font-weight: 500">
+<nav class="m-nav" style="display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 15px; font-weight: 500">
 <a href="#precos" class="sf-nl" style="text-decoration: none">Preços</a>
 <a href="#buffet" class="sf-nl" style="text-decoration: none">O buffet</a>
 <a href="#avaliacoes" class="sf-nl" style="text-decoration: none">Avaliações</a>
@@ -47,15 +65,15 @@ a{color:#F5ECE6}a:hover{color:#FF5A4E}a:focus-visible{outline:3px solid #FF5A4E;
 </nav>
 </header>
 
-<section id="topo" style="position: relative; max-width: 1280px; margin: 0 auto; padding: 8px 28px 110px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
-<div style="flex: 1 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 26px; position: relative; z-index: 2">
-<div class="sf-in" style="display: flex; flex-wrap: wrap; gap: 22px; font-size: 15px; font-weight: 700">
+<section class="m-hero" id="topo" style="position: relative; max-width: 1280px; margin: 0 auto; padding: 8px 28px 110px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div class="m-herotxt" style="flex: 1 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 26px; position: relative; z-index: 2">
+<div class="m-chips sf-in" style="display: flex; flex-wrap: wrap; gap: 22px; font-size: 15px; font-weight: 700">
 <span style="display: inline-flex; align-items: center; gap: 8px; color: #FF5A4E"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM17 6h3v2a3 3 0 0 1-3 3M7 6H4v2a3 3 0 0 0 3 3"></path></svg>[Prêmio ou destaque da casa]</span>
 <span style="display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>[Dias], [horário]</span>
 </div>
 <h1 class="sf-in d1" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(44px, 5.6vw, 80px); line-height: 0.98; letter-spacing: -0.035em">Pizza quentinha à vontade, a noite inteira.</h1>
 <p class="sf-in d2" style="margin: 0; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.55; color: #D8C7C2; max-width: 33em">Rodízio self-service em [cidade]: pizzas salgadas e doces saindo do forno a noite toda, entradas, mesa de sobremesas e [diferencial da casa]. Você se serve quantas vezes quiser.</p>
-<div class="sf-in d3" style="display: flex; flex-wrap: wrap; border-top: 1px solid #4A3232; border-bottom: 1px solid #4A3232">
+<div class="m-prices sf-in d3" style="display: flex; flex-wrap: wrap; border-top: 1px solid #4A3232; border-bottom: 1px solid #4A3232">
 <div style="flex: 1 1 140px; padding: 20px 16px 20px 0; display: flex; flex-direction: column; gap: 4px">
 <span style="font-size: 14px; font-weight: 700; color: #B8A3A0">Rodízio Clássico</span>
 <span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 8vw, 46px); line-height: 1">R$ 49,90</span>
@@ -67,15 +85,15 @@ a{color:#F5ECE6}a:hover{color:#FF5A4E}a:focus-visible{outline:3px solid #FF5A4E;
 <span style="font-size: 14px; color: #B8A3A0">Tudo do Clássico + [extras do Premium]</span>
 </div>
 </div>
-<div class="sf-in d4" style="display: flex; flex-wrap: wrap; gap: 12px">
+<div class="m-ctas sf-in d4" style="display: flex; flex-wrap: wrap; gap: 12px">
 <a class="sf-btn" href="https://wa.me/5500000000000" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; background: linear-gradient(135deg, #EF4A3F 0%, #A8121A 100%); color: #FFF3EE; font-weight: 800; font-size: 17px; padding: 19px 28px; border-radius: 2px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"></path></svg>Reservar pelo WhatsApp</a>
 <a class="sf-btn" href="#" style="display: inline-flex; align-items: center; text-decoration: none; border: 1.5px solid #F5ECE6; font-weight: 800; font-size: 17px; padding: 17px 26px; border-radius: 2px">Entrar na fila de espera</a>
 </div>
 <p class="sf-in d5" style="margin: 0; font-size: 14px; color: #B8A3A0">Bebidas à parte. [Rua, número, bairro].</p>
 </div>
 
-<div style="flex: 1 1 420px; min-width: 0; position: relative; padding-top: 170px">
-<div aria-hidden="true" style="position: absolute; top: -40px; left: 0; right: 0; display: flex; justify-content: space-around; z-index: 3; pointer-events: none">
+<div class="m-art" style="flex: 1 1 420px; min-width: 0; position: relative; padding-top: 170px">
+<div class="m-lamps" aria-hidden="true" style="position: absolute; top: -40px; left: 0; right: 0; display: flex; justify-content: space-around; z-index: 3; pointer-events: none">
 <div class="sf-lamp" style="display: flex; flex-direction: column; align-items: center"><div style="width: 2px; height: 150px; background: #3A2626"></div><div style="width: 120px; height: 60px; background: #080606; border-radius: 60px 60px 0 0; position: relative; overflow: hidden"><div style="position: absolute; left: 8px; right: 8px; bottom: -14px; height: 30px; background: #FF5A4E; border-radius: 50%"></div></div><div class="sf-glow g1" style="width: 26px; height: 14px; margin-top: -2px; background: #FFF4D6; border-radius: 0 0 14px 14px; box-shadow: 0 10px 60px 26px rgba(239,74,63,0.40)"></div></div>
 <div class="sf-lamp l2" style="display: flex; flex-direction: column; align-items: center"><div style="width: 2px; height: 96px; background: #3A2626"></div><div style="width: 120px; height: 60px; background: #080606; border-radius: 60px 60px 0 0; position: relative; overflow: hidden"><div style="position: absolute; left: 8px; right: 8px; bottom: -14px; height: 30px; background: #FF5A4E; border-radius: 50%"></div></div><div class="sf-glow g2" style="width: 26px; height: 14px; margin-top: -2px; background: #FFF4D6; border-radius: 0 0 14px 14px; box-shadow: 0 10px 60px 26px rgba(239,74,63,0.40)"></div></div>
 <div class="sf-lamp l3" style="display: flex; flex-direction: column; align-items: center"><div style="width: 2px; height: 130px; background: #3A2626"></div><div style="width: 120px; height: 60px; background: #080606; border-radius: 60px 60px 0 0; position: relative; overflow: hidden"><div style="position: absolute; left: 8px; right: 8px; bottom: -14px; height: 30px; background: #FF5A4E; border-radius: 50%"></div></div><div class="sf-glow g3" style="width: 26px; height: 14px; margin-top: -2px; background: #FFF4D6; border-radius: 0 0 14px 14px; box-shadow: 0 10px 60px 26px rgba(239,74,63,0.40)"></div></div>
@@ -97,14 +115,14 @@ a{color:#F5ECE6}a:hover{color:#FF5A4E}a:focus-visible{outline:3px solid #FF5A4E;
 </div>
 </section>
 
-<div style="background: #F5EFE6; color: #1A1212"><section id="precos" style="max-width: 1280px; margin: 0 auto; padding: 120px 28px 100px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
-<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="background: #F5EFE6; color: #1A1212"><section class="m-sec" id="precos" style="max-width: 1280px; margin: 0 auto; padding: 120px 28px 100px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+<div class="m-ctr" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(40px, 4.8vw, 64px); line-height: 1">Escolha o seu rodízio</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3D302C; max-width: 26em">As estações são reabastecidas o tempo todo e os sabores vão se alternando durante a noite. Bebidas são cobradas à parte.</p>
 <div class="sf-zoom" style="margin-top: 12px; overflow: hidden; aspect-ratio: 16 / 10"><img src="img/entradas.jpg" alt="Mesa do buffet com pães e entradas" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
 </div>
 <div style="flex: 1.3 1 520px; min-width: 0; overflow-x: auto">
-<table class="sf-t" style="width: 100%; min-width: 460px; font-size: 17px">
+<table class="m-tbl sf-t" style="width: 100%; min-width: 460px; font-size: 17px">
 <thead>
 <tr>
 <th scope="col" style="width: 50%; text-align: left; padding: 0 0 22px; font-weight: 500; color: #6E5D58; font-size: 14px; vertical-align: bottom">O que está incluso</th>
@@ -125,13 +143,13 @@ a{color:#F5ECE6}a:hover{color:#FF5A4E}a:focus-visible{outline:3px solid #FF5A4E;
 </div>
 </section></div>
 
-<section id="buffet" style="background: linear-gradient(180deg, #120D0D 0%, #4A0F13 100%); color: #F5ECE6; padding: 110px 28px">
+<section class="m-sec" id="buffet" style="background: linear-gradient(180deg, #120D0D 0%, #4A0F13 100%); color: #F5ECE6; padding: 110px 28px">
 <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(40px, 4.8vw, 64px); line-height: 1; max-width: 11em">O difícil é escolher por onde começar</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #D8C7C2; max-width: 24em">[Fotos reais do buffet, do jeito que chega à mesa.]</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px">
+<div class="m-gal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px">
 <figure class="sf-zoom" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="overflow: hidden; aspect-ratio: 3 / 4"><img src="img/pizza-doce.jpg" alt="Pizza doce de chocolate com confeitos" style="width: 100%; height: 100%; object-fit: cover; display: block"></div><figcaption style="font-size: 15px; font-weight: 700">[Pizza doce da casa]</figcaption></figure>
 <figure class="sf-zoom" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="overflow: hidden; aspect-ratio: 3 / 4"><img src="img/prato-especial.jpg" alt="Pizza de pepperoni com manjericão" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; display: block"></div><figcaption style="font-size: 15px; font-weight: 700">[Prato especial]</figcaption></figure>
 <figure class="sf-zoom" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="overflow: hidden; aspect-ratio: 3 / 4"><img src="img/mais-pedido.jpg" alt="Pizza de pepperoni com azeitonas" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 85%; display: block"></div><figcaption style="font-size: 15px; font-weight: 700">[Sabor mais pedido]</figcaption></figure>
@@ -140,16 +158,16 @@ a{color:#F5ECE6}a:hover{color:#FF5A4E}a:focus-visible{outline:3px solid #FF5A4E;
 </div>
 </section>
 
-<div style="background: #F5EFE6; color: #1A1212"><section style="max-width: 1280px; margin: 0 auto; padding: 110px 28px; display: flex; flex-direction: column; gap: 44px">
+<div style="background: #F5EFE6; color: #1A1212"><section class="m-sec" style="max-width: 1280px; margin: 0 auto; padding: 110px 28px; display: flex; flex-direction: column; gap: 44px">
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(38px, 4.4vw, 58px); line-height: 1">Como funciona a sua noite</h2>
-<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0">
+<ol class="m-steps" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0">
 <li style="display: flex; flex-direction: column; gap: 12px; padding: 28px 28px 28px 0; border-top: 1px solid #DCCFC2"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; color: #C42A22">1</span><span style="font-weight: 800; font-size: 20px">Entre na fila inteligente</span><span style="color: #6E5D58; line-height: 1.6">Pelo link ou pelo QR Code na porta. Você acompanha a vez pelo celular e chega na hora da mesa.</span></li>
 <li style="display: flex; flex-direction: column; gap: 12px; padding: 28px 28px 28px 0; border-top: 1px solid #DCCFC2"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; color: #C42A22">2</span><span style="font-weight: 800; font-size: 20px">Escolha Clássico ou Premium</span><span style="color: #6E5D58; line-height: 1.6">O Premium libera [extras do Premium]. Grupos e aniversários podem reservar antes.</span></li>
 <li style="display: flex; flex-direction: column; gap: 12px; padding: 28px 28px 28px 0; border-top: 1px solid #DCCFC2"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 64px; line-height: 1; color: #C42A22">3</span><span style="font-weight: 800; font-size: 20px">Pegue o prato e repita</span><span style="color: #6E5D58; line-height: 1.6">Sirva-se de pizzas, entradas e sobremesas no seu ritmo, quantas vezes quiser.</span></li>
 </ol>
 </section></div>
 
-<section id="avaliacoes" style="border-top: 1px solid #3A2626; padding: 110px 28px">
+<section class="m-sec m-rev" id="avaliacoes" style="border-top: 1px solid #3A2626; padding: 110px 28px">
 <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
 <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
 <span style="flex: 0 0 auto; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 160px; line-height: 0.7; color: #FF5A4E" aria-hidden="true">“</span>
@@ -166,7 +184,7 @@ a{color:#F5ECE6}a:hover{color:#FF5A4E}a:focus-visible{outline:3px solid #FF5A4E;
 </div>
 </section>
 
-<section style="display: flex; flex-wrap: wrap">
+<section class="m-row" style="display: flex; flex-wrap: wrap">
 <div style="flex: 1 1 520px; min-width: 0; position: relative; min-height: 460px; display: flex; align-items: flex-end">
 <img src="img/comemoracao.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 80%">
 <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18,13,13,0.15) 0%, rgba(18,13,13,0.93) 72%)"></div>
@@ -187,11 +205,11 @@ a{color:#F5ECE6}a:hover{color:#FF5A4E}a:focus-visible{outline:3px solid #FF5A4E;
 </div>
 </section>
 
-<div style="background: #F5EFE6; color: #1A1212"><section id="visite" style="max-width: 1280px; margin: 0 auto; padding: 110px 28px 56px; display: flex; flex-wrap: wrap; gap: 56px; align-items: stretch">
+<div style="background: #F5EFE6; color: #1A1212"><section class="m-sec m-vis" id="visite" style="max-width: 1280px; margin: 0 auto; padding: 110px 28px 56px; display: flex; flex-wrap: wrap; gap: 56px; align-items: stretch">
 <div class="sf-zoom" style="flex: 1 1 480px; min-width: 0; overflow: hidden; min-height: 380px; position: relative"><img src="img/fachada.jpg" alt="Entrada iluminada da pizzaria" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px; justify-content: center">
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(40px, 4.8vw, 64px); line-height: 1">As luzes acendem às [horário]</h2>
-<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 24px; font-size: 17px; line-height: 1.5">
+<dl class="m-dl" style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 24px; font-size: 17px; line-height: 1.5">
 <div style="border-top: 1px solid #DCCFC2; padding-top: 14px"><dt style="color: #6E5D58; font-size: 14px">Endereço</dt><dd style="margin: 4px 0 0">[Rua, número, bairro, cidade]</dd></div>
 <div style="border-top: 1px solid #DCCFC2; padding-top: 14px"><dt style="color: #6E5D58; font-size: 14px">Horário</dt><dd style="margin: 4px 0 0">[Dias da semana], das [abertura] às [fechamento]</dd></div>
 <div style="border-top: 1px solid #DCCFC2; padding-top: 14px"><dt style="color: #6E5D58; font-size: 14px">Reservas</dt><dd style="margin: 4px 0 0"><a href="https://wa.me/5500000000000" style="color: #C42A22; font-weight: 700">(00) 00000-0000</a></dd></div>
@@ -204,7 +222,7 @@ a{color:#F5ECE6}a:hover{color:#FF5A4E}a:focus-visible{outline:3px solid #FF5A4E;
 </div>
 </section></div>
 
-<footer style="max-width: 1280px; margin: 0 auto; padding: 32px 28px 40px; border-top: 1px solid #3A2626; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #B8A3A0">
+<footer class="m-foot" style="max-width: 1280px; margin: 0 auto; padding: 32px 28px 40px; border-top: 1px solid #3A2626; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #B8A3A0">
 <span>[Nome da pizzaria], [cidade]</span>
 <a href="https://www.instagram.com/">@suapizzaria no Instagram</a>
 </footer>
