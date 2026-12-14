@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo de landing page para pizzaria e rodízio</title>
+<meta name="description" content="Modelo de landing page para pizzarias e rodízios: preços em destaque, buffet, avaliações, reservas pelo WhatsApp e delivery.">
+<meta property="og:title" content="Modelo de landing page para pizzaria e rodízio">
+<meta property="og:description" content="Modelo de landing page para pizzarias e rodízios: preços em destaque, buffet, avaliações, reservas pelo WhatsApp e delivery.">
+<meta name="theme-color" content="#1B1918">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=Figtree:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#1B1918}
+a{color:#F3E3C3}a:hover{color:#F2791C}a:focus-visible{outline:3px solid #F2791C;outline-offset:3px}
+:root{--eo:cubic-bezier(0.23,1,0.32,1)}
+.sf-btn{transition:transform 160ms var(--eo),background-color 200ms ease,color 200ms ease}.sf-btn:active{transform:scale(0.97)}
+@media (hover:hover) and (pointer:fine){.sf-btn:hover{filter:brightness(1.1)}.sf-zoom:hover img{transform:scale(1.04)}}
+.sf-zoom img{transition:transform 600ms var(--eo)}
+.sf-in{opacity:0;transform:translateY(22px);animation:sfIn 900ms var(--eo) forwards}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}.d4{animation-delay:.6s}.d5{animation-delay:.75s}
+@keyframes sfIn{to{opacity:1;transform:none}}
+.sf-reveal{clip-path:inset(0 0 100% 0);animation:sfRev 1200ms cubic-bezier(0.77,0,0.175,1) .35s forwards}.sf-reveal.d2{animation-delay:.6s}@keyframes sfRev{to{clip-path:inset(0 0 0 0)}}
+.sf-lamp{transform-origin:50% 0;animation:sfSway 7s ease-in-out infinite alternate}.sf-lamp.l2{animation-duration:8.5s}.sf-lamp.l3{animation-duration:6.2s}@keyframes sfSway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+.sf-glow{opacity:0;animation:sfOn 140ms steps(2) forwards,sfOn2 900ms ease forwards}.sf-glow.g1{animation-delay:.9s,1.05s}.sf-glow.g2{animation-delay:1.15s,1.3s}.sf-glow.g3{animation-delay:1.4s,1.55s}
+@keyframes sfOn{50%{opacity:.6}to{opacity:.2}}@keyframes sfOn2{to{opacity:1}}
+.sf-check{background-color:#F3E3C3;background-image:linear-gradient(90deg,rgba(200,48,43,.55) 50%,transparent 50%),linear-gradient(rgba(200,48,43,.55) 50%,transparent 50%);background-size:32px 32px}
+.sf-t{border-collapse:separate;border-spacing:0;overflow:clip}.sf-t td,.sf-t th{border-bottom:1px solid #3A3532}.sf-t tbody tr:last-child td,.sf-t tbody tr:last-child th{border-bottom:0}
+@media (max-width:700px){.sf-nl{display:none}}
+@media (prefers-reduced-motion:reduce){.sf-in,.sf-glow{animation:sfOn2 300ms ease forwards;transform:none}.sf-reveal{animation:none;clip-path:none}.sf-lamp{animation:none}}
+</style>
+</head>
+<body>
+<div style="font-family: 'Figtree', system-ui, sans-serif; color: #F3E3C3; background: #1B1918; overflow: hidden">
+
+<header style="position: relative; z-index: 3; max-width: 1280px; margin: 0 auto; padding: 22px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px">
+<a href="#topo" style="text-decoration: none; display: flex; flex-direction: column; line-height: 1">
+<span style="font-family: 'Gloock', serif; font-size: 30px; letter-spacing: 0.04em">SUA PIZZARIA</span>
+<span style="font-size: 11px; letter-spacing: 0.32em; color: #B5A88F; margin-top: 4px">PIZZARIA &amp; RODÍZIO</span>
+</a>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 15px; font-weight: 500">
+<a href="#precos" class="sf-nl" style="text-decoration: none">Preços</a>
+<a href="#buffet" class="sf-nl" style="text-decoration: none">O buffet</a>
+<a href="#avaliacoes" class="sf-nl" style="text-decoration: none">Avaliações</a>
+<a href="#visite" class="sf-nl" style="text-decoration: none">Como chegar</a>
+<a class="sf-btn" href="https://wa.me/5500000000000" style="text-decoration: none; background: #F2791C; color: #1B1918; font-weight: 800; padding: 13px 20px; border-radius: 2px">Reservar mesa</a>
+</nav>
+</header>
+
+<section id="topo" style="position: relative; max-width: 1280px; margin: 0 auto; padding: 8px 28px 110px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 26px; position: relative; z-index: 2">
+<div class="sf-in" style="display: flex; flex-wrap: wrap; gap: 22px; font-size: 15px; font-weight: 700">
+<span style="display: inline-flex; align-items: center; gap: 8px; color: #F2791C"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM17 6h3v2a3 3 0 0 1-3 3M7 6H4v2a3 3 0 0 0 3 3"></path></svg>[Prêmio ou destaque da casa]</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>[Dias], [horário]</span>
+</div>
+<h1 class="sf-in d1" style="margin: 0; font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(44px, 5.6vw, 80px); line-height: 0.98; letter-spacing: -0.015em">Pizza quentinha à vontade, a noite inteira.</h1>
+<p class="sf-in d2" style="margin: 0; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.55; color: #D9CBB0; max-width: 33em">Rodízio self-service em [cidade]: pizzas salgadas e doces saindo do forno a noite toda, entradas, mesa de sobremesas e [diferencial da casa]. Você se serve quantas vezes quiser.</p>
+<div class="sf-in d3" style="display: flex; flex-wrap: wrap; border-top: 1px solid #4A443F; border-bottom: 1px solid #4A443F">
+<div style="flex: 1 1 140px; padding: 20px 16px 20px 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 14px; font-weight: 700; color: #B5A88F">Rodízio Clássico</span>
+<span style="font-family: 'Gloock', serif; font-size: clamp(32px, 8vw, 46px); line-height: 1">R$ 49,90</span>
+<span style="font-size: 14px; color: #B5A88F">Pizzas, entradas e sobremesas</span>
+</div>
+<div style="flex: 1 1 140px; padding: 20px 0 20px 16px; border-left: 1px solid #4A443F; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 14px; font-weight: 700; color: #F2791C">Rodízio Premium</span>
+<span style="font-family: 'Gloock', serif; font-size: clamp(32px, 8vw, 46px); line-height: 1">R$ 69,90</span>
+<span style="font-size: 14px; color: #B5A88F">Tudo do Clássico + [extras do Premium]</span>
+</div>
+</div>
+<div class="sf-in d4" style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="sf-btn" href="https://wa.me/5500000000000" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; background: #F2791C; color: #1B1918; font-weight: 800; font-size: 17px; padding: 19px 28px; border-radius: 2px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"></path></svg>Reservar pelo WhatsApp</a>
+<a class="sf-btn" href="#" style="display: inline-flex; align-items: center; text-decoration: none; border: 1.5px solid #F3E3C3; font-weight: 800; font-size: 17px; padding: 17px 26px; border-radius: 2px">Entrar na fila de espera</a>
+</div>
+<p class="sf-in d5" style="margin: 0; font-size: 14px; color: #B5A88F">Bebidas à parte. [Rua, número, bairro].</p>
+</div>
+
+<div style="flex: 1 1 420px; min-width: 0; position: relative; padding-top: 170px">
+<div aria-hidden="true" style="position: absolute; top: -40px; left: 0; right: 0; display: flex; justify-content: space-around; z-index: 3; pointer-events: none">
+<div class="sf-lamp" style="display: flex; flex-direction: column; align-items: center"><div style="width: 2px; height: 150px; background: #3A3532"></div><div style="width: 120px; height: 60px; background: #0F0E0D; border-radius: 60px 60px 0 0; position: relative; overflow: hidden"><div style="position: absolute; left: 8px; right: 8px; bottom: -14px; height: 30px; background: #F2791C; border-radius: 50%"></div></div><div class="sf-glow g1" style="width: 26px; height: 14px; margin-top: -2px; background: #FFF4D6; border-radius: 0 0 14px 14px; box-shadow: 0 10px 60px 26px rgba(242,121,28,0.42)"></div></div>
+<div class="sf-lamp l2" style="display: flex; flex-direction: column; align-items: center"><div style="width: 2px; height: 96px; background: #3A3532"></div><div style="width: 120px; height: 60px; background: #0F0E0D; border-radius: 60px 60px 0 0; position: relative; overflow: hidden"><div style="position: absolute; left: 8px; right: 8px; bottom: -14px; height: 30px; background: #F2791C; border-radius: 50%"></div></div><div class="sf-glow g2" style="width: 26px; height: 14px; margin-top: -2px; background: #FFF4D6; border-radius: 0 0 14px 14px; box-shadow: 0 10px 60px 26px rgba(242,121,28,0.42)"></div></div>
+<div class="sf-lamp l3" style="display: flex; flex-direction: column; align-items: center"><div style="width: 2px; height: 130px; background: #3A3532"></div><div style="width: 120px; height: 60px; background: #0F0E0D; border-radius: 60px 60px 0 0; position: relative; overflow: hidden"><div style="position: absolute; left: 8px; right: 8px; bottom: -14px; height: 30px; background: #F2791C; border-radius: 50%"></div></div><div class="sf-glow g3" style="width: 26px; height: 14px; margin-top: -2px; background: #FFF4D6; border-radius: 0 0 14px 14px; box-shadow: 0 10px 60px 26px rgba(242,121,28,0.42)"></div></div>
+</div>
+<div style="position: relative; display: flex; justify-content: flex-end">
+<div class="sf-reveal" style="width: 78%; aspect-ratio: 4 / 5; overflow: hidden"><img src="img/buffet-pizzas.svg" alt="Foto do buffet de pizzas" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div class="sf-reveal d2" style="position: absolute; left: 0; bottom: -56px; width: 44%; aspect-ratio: 3 / 4; overflow: hidden; border: 8px solid #1B1918"><img src="img/prato-destaque.svg" alt="Foto de um prato em destaque" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+</div>
+</div>
+</section>
+
+<section class="sf-check" style="padding: 28px">
+<div style="max-width: 1080px; margin: 0 auto; background: #1B1918; padding: 30px 36px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 14px; font-weight: 800; color: #F2791C">[Dia da promoção]</span>
+<span style="font-family: 'Gloock', serif; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.05">[Nome da promoção]: Clássico por R$ 39,90</span>
+</div>
+<a class="sf-btn" href="https://wa.me/5500000000000" style="text-decoration: none; background: #F3E3C3; color: #1B1918; font-weight: 800; padding: 17px 24px; border-radius: 2px">Quero aproveitar</a>
+</div>
+</section>
+
+<section id="precos" style="max-width: 1280px; margin: 0 auto; padding: 120px 28px 100px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(40px, 4.8vw, 64px); line-height: 1">Escolha o seu rodízio</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #D9CBB0; max-width: 26em">As estações são reabastecidas o tempo todo e os sabores vão se alternando durante a noite. Bebidas são cobradas à parte.</p>
+<div class="sf-zoom" style="margin-top: 12px; overflow: hidden; aspect-ratio: 16 / 10"><img src="img/entradas.svg" alt="Foto das entradas do buffet" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+</div>
+<div style="flex: 1.3 1 520px; min-width: 0; overflow-x: auto">
+<table class="sf-t" style="width: 100%; min-width: 460px; font-size: 17px">
+<thead>
+<tr>
+<th scope="col" style="width: 50%; text-align: left; padding: 0 0 22px; font-weight: 500; color: #B5A88F; font-size: 14px; vertical-align: bottom">O que está incluso</th>
+<th scope="col" style="width: 25%; text-align: center; padding: 0 12px 22px; vertical-align: bottom"><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 14px; font-weight: 700; color: #B5A88F">Clássico</span><span style="font-family: 'Gloock', serif; font-weight: 400; font-size: 32px">R$ 49,90</span></div></th>
+<th scope="col" style="width: 25%; text-align: center; padding: 0 12px 22px; vertical-align: bottom; background: #262321"><div style="display: flex; flex-direction: column; gap: 4px; padding-top: 18px"><span style="font-size: 14px; font-weight: 700; color: #F2791C">Premium</span><span style="font-family: 'Gloock', serif; font-weight: 400; font-size: 32px">R$ 69,90</span></div></th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; padding: 18px 0; font-weight: 500">Pizzas salgadas de vários sabores</th><td style="text-align: center; color: #F3E3C3">✓</td><td style="text-align: center; color: #F2791C; background: #262321">✓</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 0; font-weight: 500">Pizzas doces</th><td style="text-align: center; color: #F3E3C3">✓</td><td style="text-align: center; color: #F2791C; background: #262321">✓</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 0; font-weight: 500">Entradas: batata frita e salgadinhos</th><td style="text-align: center; color: #F3E3C3">✓</td><td style="text-align: center; color: #F2791C; background: #262321">✓</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 0; font-weight: 500">Mesa de sobremesas, pudins e mousses</th><td style="text-align: center; color: #F3E3C3">✓</td><td style="text-align: center; color: #F2791C; background: #262321">✓</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 0; font-weight: 500">[Estação especial, ex.: massas]</th><td style="text-align: center; color: #6E655C">—</td><td style="text-align: center; color: #F2791C; background: #262321">✓</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 18px 0; font-weight: 500">[Sobremesa especial, ex.: sorvete]</th><td style="text-align: center; color: #6E655C">—</td><td style="text-align: center; color: #F2791C; background: #262321">✓</td></tr>
+</tbody>
+</table>
+<p style="margin: 18px 0 0; font-size: 14px; color: #B5A88F">Valores ilustrativos, por pessoa.</p>
+</div>
+</section>
+
+<section id="buffet" style="background: #F3E3C3; color: #1B1918; padding: 110px 28px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<h2 style="margin: 0; font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(40px, 4.8vw, 64px); line-height: 1; max-width: 11em">O difícil é escolher por onde começar</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A443F; max-width: 24em">[Fotos reais do buffet, do jeito que chega à mesa.]</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px">
+<figure class="sf-zoom" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="overflow: hidden; aspect-ratio: 3 / 4"><img src="img/pizza-doce.svg" alt="Foto de pizza doce" style="width: 100%; height: 100%; object-fit: cover; display: block"></div><figcaption style="font-size: 15px; font-weight: 700">[Pizza doce da casa]</figcaption></figure>
+<figure class="sf-zoom" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="overflow: hidden; aspect-ratio: 3 / 4"><img src="img/prato-especial.svg" alt="Foto de um prato especial" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; display: block"></div><figcaption style="font-size: 15px; font-weight: 700">[Prato especial]</figcaption></figure>
+<figure class="sf-zoom" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="overflow: hidden; aspect-ratio: 3 / 4"><img src="img/mais-pedido.svg" alt="Foto de pizza de chocolate" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 85%; display: block"></div><figcaption style="font-size: 15px; font-weight: 700">[Sabor mais pedido]</figcaption></figure>
+<figure class="sf-zoom" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="overflow: hidden; aspect-ratio: 3 / 4"><img src="img/salao.svg" alt="Foto do salão" style="width: 100%; height: 100%; object-fit: cover; display: block"></div><figcaption style="font-size: 15px; font-weight: 700">[O salão]</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 110px 28px; display: flex; flex-direction: column; gap: 44px">
+<h2 style="margin: 0; font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 58px); line-height: 1">Como funciona a sua noite</h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0">
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 28px 28px 28px 0; border-top: 1px solid #4A443F"><span style="font-family: 'Gloock', serif; font-size: 64px; line-height: 1; color: #F2791C">1</span><span style="font-weight: 800; font-size: 20px">Entre na fila inteligente</span><span style="color: #B5A88F; line-height: 1.6">Pelo link ou pelo QR Code na porta. Você acompanha a vez pelo celular e chega na hora da mesa.</span></li>
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 28px 28px 28px 0; border-top: 1px solid #4A443F"><span style="font-family: 'Gloock', serif; font-size: 64px; line-height: 1; color: #F2791C">2</span><span style="font-weight: 800; font-size: 20px">Escolha Clássico ou Premium</span><span style="color: #B5A88F; line-height: 1.6">O Premium libera [extras do Premium]. Grupos e aniversários podem reservar antes.</span></li>
+<li style="display: flex; flex-direction: column; gap: 12px; padding: 28px 28px 28px 0; border-top: 1px solid #4A443F"><span style="font-family: 'Gloock', serif; font-size: 64px; line-height: 1; color: #F2791C">3</span><span style="font-weight: 800; font-size: 20px">Pegue o prato e repita</span><span style="color: #B5A88F; line-height: 1.6">Sirva-se de pizzas, entradas e sobremesas no seu ritmo, quantas vezes quiser.</span></li>
+</ol>
+</section>
+
+<section id="avaliacoes" style="border-top: 1px solid #3A3532; padding: 110px 28px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<span style="flex: 0 0 auto; font-family: 'Gloock', serif; font-size: 160px; line-height: 0.7; color: #F2791C" aria-hidden="true">“</span>
+<blockquote style="flex: 1 1 520px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-family: 'Gloock', serif; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.18">[Depoimento em destaque de um cliente real, copiado do Google ou do Instagram.]</p>
+<footer style="font-size: 15px; font-weight: 700; color: #B5A88F">[Nome do cliente], avaliação no Google</footer>
+</blockquote>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px">
+<figure style="margin: 0; padding-top: 22px; border-top: 2px solid #F2791C; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.55">“[Depoimento de cliente sobre a experiência.]”</blockquote><figcaption style="font-size: 14px; font-weight: 700; color: #B5A88F">[Nome do cliente]</figcaption></figure>
+<figure style="margin: 0; padding-top: 22px; border-top: 2px solid #F2791C; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.55">“[Depoimento de cliente sobre o atendimento.]”</blockquote><figcaption style="font-size: 14px; font-weight: 700; color: #B5A88F">[Nome do cliente]</figcaption></figure>
+<figure style="margin: 0; padding-top: 22px; border-top: 2px solid #F2791C; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.55">“[Depoimento de cliente sobre os sabores.]”</blockquote><figcaption style="font-size: 14px; font-weight: 700; color: #B5A88F">[Nome do cliente]</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 520px; min-width: 0; position: relative; min-height: 460px; display: flex; align-items: flex-end">
+<img src="img/buffet-pizzas.svg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 80%">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(27,25,24,0.15) 0%, rgba(27,25,24,0.92) 72%)"></div>
+<div style="position: relative; padding: 48px 40px; display: flex; flex-direction: column; gap: 16px; max-width: 520px">
+<h2 style="margin: 0; font-family: 'Gloock', serif; font-weight: 400; font-size: 44px; line-height: 1.02">Comemore seu aniversário com a gente</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D9CBB0">Reservas e condições especiais para aniversariantes e grupos. Chame a turma e garanta as mesas com antecedência.</p>
+<a class="sf-btn" href="https://wa.me/5500000000000" style="align-self: flex-start; text-decoration: none; background: #F3E3C3; color: #1B1918; font-weight: 800; padding: 17px 24px; border-radius: 2px">Reservar para o grupo</a>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; background: #F2791C; color: #1B1918; padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; gap: 18px">
+<h2 style="margin: 0; font-family: 'Gloock', serif; font-weight: 400; font-size: 44px; line-height: 1.02">Prefere em casa? Peça por delivery</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6">As mesmas pizzas do rodízio, com entrega pelo [app de delivery]. [Promoção do delivery].</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a class="sf-btn" href="#" style="text-decoration: none; background: #1B1918; color: #F3E3C3; font-weight: 800; padding: 17px 24px; border-radius: 2px">Pedir delivery</a>
+<a class="sf-btn" href="#" style="text-decoration: none; border: 1.5px solid #1B1918; color: #1B1918; font-weight: 800; padding: 15px 22px; border-radius: 2px">Ver cardápio</a>
+<a class="sf-btn" href="https://wa.me/5500000000000" style="text-decoration: none; border: 1.5px solid #1B1918; color: #1B1918; font-weight: 800; padding: 15px 22px; border-radius: 2px">Falar no WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section id="visite" style="max-width: 1280px; margin: 0 auto; padding: 110px 28px 56px; display: flex; flex-wrap: wrap; gap: 56px; align-items: stretch">
+<div class="sf-zoom" style="flex: 1 1 480px; min-width: 0; overflow: hidden; min-height: 380px; position: relative"><img src="img/fachada.svg" alt="Foto da fachada" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px; justify-content: center">
+<h2 style="margin: 0; font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(40px, 4.8vw, 64px); line-height: 1">As luzes acendem às [horário]</h2>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 24px; font-size: 17px; line-height: 1.5">
+<div style="border-top: 1px solid #4A443F; padding-top: 14px"><dt style="color: #B5A88F; font-size: 14px">Endereço</dt><dd style="margin: 4px 0 0">[Rua, número, bairro, cidade]</dd></div>
+<div style="border-top: 1px solid #4A443F; padding-top: 14px"><dt style="color: #B5A88F; font-size: 14px">Horário</dt><dd style="margin: 4px 0 0">[Dias da semana], das [abertura] às [fechamento]</dd></div>
+<div style="border-top: 1px solid #4A443F; padding-top: 14px"><dt style="color: #B5A88F; font-size: 14px">Reservas</dt><dd style="margin: 4px 0 0"><a href="https://wa.me/5500000000000">(00) 00000-0000</a></dd></div>
+<div style="border-top: 1px solid #4A443F; padding-top: 14px"><dt style="color: #B5A88F; font-size: 14px">Estacionamento</dt><dd style="margin: 4px 0 0">[Estacionamento ou acessibilidade]</dd></div>
+</dl>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="sf-btn" href="https://www.google.com/maps" style="text-decoration: none; background: #F2791C; color: #1B1918; font-weight: 800; padding: 18px 26px; border-radius: 2px">Abrir no Google Maps</a>
+<a class="sf-btn" href="#" style="text-decoration: none; border: 1.5px solid #F3E3C3; font-weight: 800; padding: 16px 24px; border-radius: 2px">Fila de espera</a>
+</div>
+</div>
+</section>
+
+<footer style="max-width: 1280px; margin: 0 auto; padding: 32px 28px 40px; border-top: 1px solid #3A3532; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #B5A88F">
+<span>[Nome da pizzaria], [cidade]</span>
+<a href="https://www.instagram.com/">@suapizzaria no Instagram</a>
+</footer>
+
+</div>
+</body>
+</html>
